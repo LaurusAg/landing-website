@@ -12,7 +12,7 @@ export default function Footer() {
 					Los Angeles, CA
 				</span>
 				<span className={styles.txt}>
-					Copyright © 2025
+					Copyright © 2026
 				</span>
 			</div>
 		</section>
